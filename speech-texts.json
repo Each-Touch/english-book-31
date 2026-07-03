@@ -1,0 +1,79 @@
+{
+  "voice": "adult male | teacher clear",
+  "reference": "12-adult-male-teacher-clear.wav",
+  "cfg_value": 1.35,
+  "inference_timesteps": 12,
+  "normalize": false,
+  "pages": [
+    {
+      "page": 0,
+      "visible": "Apples Are Good for Health",
+      "speech": "Apples Are Good for Health"
+    },
+    {
+      "page": 1,
+      "visible": "There are many kinds of apples.",
+      "speech": "There are many kinds of apples."
+    },
+    {
+      "page": 2,
+      "visible": "Some apples are green, some are yellow, and some are red.",
+      "speech": "Some apples are green, some are yellow, and some are red."
+    },
+    {
+      "page": 3,
+      "visible": "All apples grow on trees.",
+      "speech": "All apples grow on trees."
+    },
+    {
+      "page": 4,
+      "visible": "Some apples are sweet.",
+      "speech": "Some apples are sweet."
+    },
+    {
+      "page": 5,
+      "visible": "Sweet apples taste best when eaten raw.",
+      "speech": "Sweet apples taste best when eaten raw."
+    },
+    {
+      "page": 6,
+      "visible": "Other apples are tart.",
+      "speech": "Other apples are tart."
+    },
+    {
+      "page": 7,
+      "visible": "Tart apples taste best when cooked.",
+      "speech": "Tart apples taste best when cooked."
+    },
+    {
+      "page": 8,
+      "visible": "Apples are not only delicious but also very good for our health.",
+      "speech": "Apples are not only delicious but also very good for our health."
+    },
+    {
+      "page": 9,
+      "visible": "They have a lot of vitamins, for example, vitamin C.",
+      "speech": "They have a lot of vitamins, for example, vitamin C."
+    },
+    {
+      "page": 10,
+      "visible": "It helps our body stay strong.",
+      "speech": "It helps our body stay strong."
+    },
+    {
+      "page": 11,
+      "visible": "Apples also have fibre, which is good for our stomach.",
+      "speech": "Apples also have fibre, which is good for our stomach."
+    },
+    {
+      "page": 12,
+      "visible": "As the saying goes, “An apple a day keeps the doctor away.”",
+      "speech": "As the saying goes, \"An apple a day keeps the doctor away.\""
+    },
+    {
+      "page": 13,
+      "visible": "Eating apples can help us stay healthy and feel good.",
+      "speech": "Eating apples can help us stay healthy and feel good."
+    }
+  ]
+}

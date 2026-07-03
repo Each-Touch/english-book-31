@@ -1,0 +1,573 @@
+{
+  "passageNumber": 31,
+  "title": "Apples Are Good for Health",
+  "units": [
+    "第一单元 开始",
+    "第二单元 发展",
+    "第三单元 结尾"
+  ],
+  "pages": [
+    {
+      "image": "assets/images/00.png",
+      "en": "Apples Are Good for Health",
+      "cn": "第 31 篇",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/01.png",
+      "en": "There are many kinds of apples.",
+      "cn": "苹果有很多种。",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/02.png",
+      "en": "Some apples are green, some are yellow, and some are red.",
+      "cn": "有些苹果是绿色的，有些是黄色的，还有些是红色的。",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/03.png",
+      "en": "All apples grow on trees.",
+      "cn": "所有苹果都长在树上。",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/04.png",
+      "en": "Some apples are sweet.",
+      "cn": "有些苹果很甜。",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/05.png",
+      "en": "Sweet apples taste best when eaten raw.",
+      "cn": "甜苹果生吃味道最好。",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/06.png",
+      "en": "Other apples are tart.",
+      "cn": "其他苹果很酸。",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/07.png",
+      "en": "Tart apples taste best when cooked.",
+      "cn": "酸苹果煮熟后味道最好。",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/08.png",
+      "en": "Apples are not only delicious but also very good for our health.",
+      "cn": "苹果不仅美味，而且对我们的健康非常有益。",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/09.png",
+      "en": "They have a lot of vitamins, for example, vitamin C.",
+      "cn": "它们含有许多维生素，例如维生素 C。",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/10.png",
+      "en": "It helps our body stay strong.",
+      "cn": "它帮助我们的身体保持强壮。",
+      "unit": 3
+    },
+    {
+      "image": "assets/images/11.png",
+      "en": "Apples also have fibre, which is good for our stomach.",
+      "cn": "苹果还含有纤维，对我们的胃有好处。",
+      "unit": 3
+    },
+    {
+      "image": "assets/images/12.png",
+      "en": "As the saying goes, “An apple a day keeps the doctor away.”",
+      "cn": "俗话说：“一天一个苹果，医生远离我。”",
+      "unit": 3
+    },
+    {
+      "image": "assets/images/13.png",
+      "en": "Eating apples can help us stay healthy and feel good.",
+      "cn": "吃苹果能帮助我们保持健康并感觉良好。",
+      "unit": 3
+    }
+  ],
+  "dictionary": {
+    "a": {
+      "phonetic": "/ə/",
+      "translation": "一个；一"
+    },
+    "all": {
+      "phonetic": "/ɔl/",
+      "translation": "全部"
+    },
+    "also": {
+      "phonetic": "/ˈɔlsoʊ/",
+      "translation": "还"
+    },
+    "an": {
+      "phonetic": "/ən/",
+      "translation": "一个；一"
+    },
+    "and": {
+      "phonetic": "/ænd/",
+      "translation": "和"
+    },
+    "apple": {
+      "phonetic": "/ˈæpəl/",
+      "translation": "苹果"
+    },
+    "apples": {
+      "phonetic": "/ˈæpəlz/",
+      "translation": "苹果"
+    },
+    "are": {
+      "phonetic": "/ər/",
+      "translation": "是"
+    },
+    "as": {
+      "phonetic": "/æz/",
+      "translation": "作为；像"
+    },
+    "away": {
+      "phonetic": "/əˈweɪ/",
+      "translation": "离开"
+    },
+    "best": {
+      "phonetic": "/bɛst/",
+      "translation": "最好的"
+    },
+    "body": {
+      "phonetic": "[ˈbɒdi]",
+      "translation": "身体",
+      "cardId": "core-009"
+    },
+    "but": {
+      "phonetic": "/bət/",
+      "translation": "但"
+    },
+    "c": {
+      "phonetic": "/siː/",
+      "translation": "字母 C"
+    },
+    "can": {
+      "phonetic": "/kən/",
+      "translation": "能"
+    },
+    "cooked": {
+      "phonetic": "/kʊkt/",
+      "translation": "煮熟的"
+    },
+    "day": {
+      "phonetic": "/deɪ/",
+      "translation": "天"
+    },
+    "delicious": {
+      "phonetic": "/dɪˈlɪʃəs/",
+      "translation": "可口的"
+    },
+    "doctor": {
+      "phonetic": "[ˈdɒktə(r)]",
+      "translation": "医生",
+      "cardId": "core-011"
+    },
+    "eaten": {
+      "phonetic": "/ˈitən/",
+      "translation": "吃过"
+    },
+    "eating": {
+      "phonetic": "/ˈitɪŋ/",
+      "translation": "吃"
+    },
+    "example": {
+      "phonetic": "/ɪgˈzæmpəl/",
+      "translation": "例子"
+    },
+    "feel": {
+      "phonetic": "/fil/",
+      "translation": "感觉"
+    },
+    "fibre": {
+      "phonetic": "/ˈfaɪbər/",
+      "translation": "纤维"
+    },
+    "for": {
+      "phonetic": "/fɔːr/",
+      "translation": "为了；给"
+    },
+    "goes": {
+      "phonetic": "/goʊz/",
+      "translation": "去"
+    },
+    "good": {
+      "phonetic": "/gʊd/",
+      "translation": "好的"
+    },
+    "green": {
+      "phonetic": "[ɡriːn]",
+      "translation": "绿色的",
+      "cardId": "core-001"
+    },
+    "grow": {
+      "phonetic": "/groʊ/",
+      "translation": "生长"
+    },
+    "have": {
+      "phonetic": "/hæv/",
+      "translation": "有"
+    },
+    "health": {
+      "phonetic": "[helθ]",
+      "translation": "健康",
+      "cardId": "core-007"
+    },
+    "healthy": {
+      "phonetic": "[ˈhelθi]",
+      "translation": "健康的",
+      "cardId": "core-012"
+    },
+    "help": {
+      "phonetic": "/hɛlp/",
+      "translation": "帮助"
+    },
+    "helps": {
+      "phonetic": "/hɛlps/",
+      "translation": "帮助"
+    },
+    "is": {
+      "phonetic": "/ɪz/",
+      "translation": "是"
+    },
+    "it": {
+      "phonetic": "/ɪt/",
+      "translation": "它"
+    },
+    "keeps": {
+      "phonetic": "/kips/",
+      "translation": "保持"
+    },
+    "kinds": {
+      "phonetic": "/kaɪnz/",
+      "translation": "种类"
+    },
+    "lot": {
+      "phonetic": "/lɔt/",
+      "translation": "很多"
+    },
+    "many": {
+      "phonetic": "/ˈmɛni/",
+      "translation": "许多"
+    },
+    "not": {
+      "phonetic": "/nɑt/",
+      "translation": "不是"
+    },
+    "of": {
+      "phonetic": "/əv/",
+      "translation": "……的"
+    },
+    "on": {
+      "phonetic": "/ɑːn/",
+      "translation": "在……上"
+    },
+    "only": {
+      "phonetic": "/ˈoʊnli/",
+      "translation": "仅有的"
+    },
+    "other": {
+      "phonetic": "[ˈʌðə(r)]",
+      "translation": "其他的",
+      "cardId": "core-006"
+    },
+    "our": {
+      "phonetic": "/ɑr/",
+      "translation": "我们的"
+    },
+    "raw": {
+      "phonetic": "[rɔː]",
+      "translation": "生的；未煮的",
+      "cardId": "core-005"
+    },
+    "red": {
+      "phonetic": "[red]",
+      "translation": "红色的",
+      "cardId": "core-002"
+    },
+    "saying": {
+      "phonetic": "/seɪɪŋ/",
+      "translation": "说"
+    },
+    "some": {
+      "phonetic": "/səm/",
+      "translation": "一些"
+    },
+    "stay": {
+      "phonetic": "/steɪ/",
+      "translation": "停留"
+    },
+    "stomach": {
+      "phonetic": "[ˈstʌmək]",
+      "translation": "胃",
+      "cardId": "core-010"
+    },
+    "strong": {
+      "phonetic": "/strɔŋ/",
+      "translation": "强的"
+    },
+    "sweet": {
+      "phonetic": "[swiːt]",
+      "translation": "甜的",
+      "cardId": "core-003"
+    },
+    "tart": {
+      "phonetic": "/tɑrt/",
+      "translation": "酸"
+    },
+    "taste": {
+      "phonetic": "[teɪst]",
+      "translation": "尝起来；味道",
+      "cardId": "core-004"
+    },
+    "the": {
+      "phonetic": "/ðə/",
+      "translation": "这个；那个"
+    },
+    "there": {
+      "phonetic": "/ðer/",
+      "translation": "那里；有"
+    },
+    "they": {
+      "phonetic": "/ðeɪ/",
+      "translation": "他们；它们"
+    },
+    "trees": {
+      "phonetic": "/triz/",
+      "translation": "树"
+    },
+    "us": {
+      "phonetic": "/ˈjuˈɛs/",
+      "translation": "我们"
+    },
+    "very": {
+      "phonetic": "/ˈvɛri/",
+      "translation": "非常"
+    },
+    "vitamin": {
+      "phonetic": "[ˈvɪtəmɪn]",
+      "translation": "维生素",
+      "cardId": "core-008"
+    },
+    "vitamins": {
+      "phonetic": "/ˈvaɪtəmənz/",
+      "translation": "维生素"
+    },
+    "when": {
+      "phonetic": "/wɪn/",
+      "translation": "什么时候"
+    },
+    "which": {
+      "phonetic": "/wɪʧ/",
+      "translation": "哪个"
+    },
+    "yellow": {
+      "phonetic": "/ˈjɛloʊ/",
+      "translation": "黄色的"
+    }
+  },
+  "coreCards": [
+    {
+      "id": "core-001",
+      "word": "green",
+      "speak": "green",
+      "phonetic": "[ɡriːn]",
+      "meaning": "绿色的",
+      "memory": "green → 绿色的",
+      "match": "green",
+      "example": "Some apples are green, some are yellow, and some are red. 有些苹果是绿色的，有些是黄色的，还有些是红色的。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-002",
+      "word": "red",
+      "speak": "red",
+      "phonetic": "[red]",
+      "meaning": "红色的",
+      "memory": "red → 红色的",
+      "match": "red",
+      "example": "Some apples are green, some are yellow, and some are red. 有些苹果是绿色的，有些是黄色的，还有些是红色的。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-003",
+      "word": "sweet",
+      "speak": "sweet",
+      "phonetic": "[swiːt]",
+      "meaning": "甜的",
+      "memory": "sweet → 甜的",
+      "match": "sweet",
+      "example": "Some apples are sweet. 有些苹果很甜。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-004",
+      "word": "taste",
+      "speak": "taste",
+      "phonetic": "[teɪst]",
+      "meaning": "尝起来；味道",
+      "memory": "taste → 尝起来；味道",
+      "match": "taste",
+      "example": "Sweet apples taste best when eaten raw. 甜苹果生吃味道最好。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-005",
+      "word": "raw",
+      "speak": "raw",
+      "phonetic": "[rɔː]",
+      "meaning": "生的；未煮的",
+      "memory": "raw → 生的；未煮的",
+      "match": "raw",
+      "example": "Sweet apples taste best when eaten raw. 甜苹果生吃味道最好。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-006",
+      "word": "other",
+      "speak": "other",
+      "phonetic": "[ˈʌðə(r)]",
+      "meaning": "其他的",
+      "memory": "other → 其他的",
+      "match": "other",
+      "example": "Other apples are tart. 其他苹果很酸。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-007",
+      "word": "health",
+      "speak": "health",
+      "phonetic": "[helθ]",
+      "meaning": "健康",
+      "memory": "health → 健康",
+      "match": "health",
+      "example": "Apples are not only delicious but also very good for our health. 苹果不仅美味，而且对我们的健康非常有益。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-008",
+      "word": "vitamin",
+      "speak": "vitamin",
+      "phonetic": "[ˈvɪtəmɪn]",
+      "meaning": "维生素",
+      "memory": "vitamin → 维生素",
+      "match": "vitamin",
+      "example": "They have a lot of vitamins, for example, vitamin C. 它们含有许多维生素，例如维生素 C。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-009",
+      "word": "body",
+      "speak": "body",
+      "phonetic": "[ˈbɒdi]",
+      "meaning": "身体",
+      "memory": "body → 身体",
+      "match": "body",
+      "example": "It helps our body stay strong. 它帮助我们的身体保持强壮。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-010",
+      "word": "stomach",
+      "speak": "stomach",
+      "phonetic": "[ˈstʌmək]",
+      "meaning": "胃",
+      "memory": "stomach → 胃",
+      "match": "stomach",
+      "example": "Apples also have fibre, which is good for our stomach. 苹果还含有纤维，对我们的胃有好处。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-011",
+      "word": "doctor",
+      "speak": "doctor",
+      "phonetic": "[ˈdɒktə(r)]",
+      "meaning": "医生",
+      "memory": "doctor → 医生",
+      "match": "doctor",
+      "example": "As the saying goes, “An apple a day keeps the doctor away.” 俗话说：“一天一个苹果，医生远离我。”",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-012",
+      "word": "healthy",
+      "speak": "healthy",
+      "phonetic": "[ˈhelθi]",
+      "meaning": "健康的",
+      "memory": "healthy → 健康的",
+      "match": "healthy",
+      "example": "Eating apples can help us stay healthy and feel good. 吃苹果能帮助我们保持健康并感觉良好。",
+      "note": "先听发音，再跟着句子读一遍。"
+    }
+  ],
+  "coreWords": [
+    {
+      "word": "green",
+      "phonetic": "[ɡriːn]",
+      "meaning": "绿色的"
+    },
+    {
+      "word": "red",
+      "phonetic": "[red]",
+      "meaning": "红色的"
+    },
+    {
+      "word": "sweet",
+      "phonetic": "[swiːt]",
+      "meaning": "甜的"
+    },
+    {
+      "word": "taste",
+      "phonetic": "[teɪst]",
+      "meaning": "尝起来；味道"
+    },
+    {
+      "word": "raw",
+      "phonetic": "[rɔː]",
+      "meaning": "生的；未煮的"
+    },
+    {
+      "word": "other",
+      "phonetic": "[ˈʌðə(r)]",
+      "meaning": "其他的"
+    },
+    {
+      "word": "health",
+      "phonetic": "[helθ]",
+      "meaning": "健康"
+    },
+    {
+      "word": "vitamin",
+      "phonetic": "[ˈvɪtəmɪn]",
+      "meaning": "维生素"
+    },
+    {
+      "word": "body",
+      "phonetic": "[ˈbɒdi]",
+      "meaning": "身体"
+    },
+    {
+      "word": "stomach",
+      "phonetic": "[ˈstʌmək]",
+      "meaning": "胃"
+    },
+    {
+      "word": "doctor",
+      "phonetic": "[ˈdɒktə(r)]",
+      "meaning": "医生"
+    },
+    {
+      "word": "healthy",
+      "phonetic": "[ˈhelθi]",
+      "meaning": "健康的"
+    }
+  ]
+}
