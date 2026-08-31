@@ -1,79 +1,173 @@
 {
-  "voice": "adult male | teacher clear",
-  "reference": "12-adult-male-teacher-clear.wav",
-  "cfg_value": 1.35,
-  "inference_timesteps": 12,
+  "voice": "温暖自然英式女老师｜IndexTTS2.5 慢速教学",
+  "reference": "/Users/zhaozixu/Applications/IndexTTS-2.5/presets/british_teacher/reference_slow.wav",
+  "cfg_value": 1.6,
+  "inference_timesteps": 10,
   "normalize": false,
   "pages": [
     {
       "page": 0,
       "visible": "Apples Are Good for Health",
-      "speech": "Apples Are Good for Health"
+      "speech": "Apples Are Good for Health",
+      "file": "sentences/page-00.mp3",
+      "duration_seconds": 3.344,
+      "raw_duration_seconds": 1.92,
+      "asr": "Apples are good for health.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 1,
       "visible": "There are many kinds of apples.",
-      "speech": "There are many kinds of apples."
+      "speech": "There are many kinds of apples.",
+      "file": "sentences/page-01.mp3",
+      "duration_seconds": 4.563,
+      "raw_duration_seconds": 2.4,
+      "asr": "There are many kinds of apples.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 2,
       "visible": "Some apples are green, some are yellow, and some are red.",
-      "speech": "Some apples are green, some are yellow, and some are red."
+      "speech": "Some apples are green, some are yellow, and some are red.",
+      "file": "sentences/page-02.mp3",
+      "duration_seconds": 5.457,
+      "raw_duration_seconds": 3.68,
+      "asr": "Some apples are green, some are yellow, and some are red.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 3,
       "visible": "All apples grow on trees.",
-      "speech": "All apples grow on trees."
+      "speech": "All apples grow on trees.",
+      "file": "sentences/page-03.mp3",
+      "duration_seconds": 4.005,
+      "raw_duration_seconds": 1.92,
+      "asr": "All apples grow on trees.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 4,
       "visible": "Some apples are sweet.",
-      "speech": "Some apples are sweet."
+      "speech": "Some apples are sweet.",
+      "file": "sentences/page-04.mp3",
+      "duration_seconds": 3.297,
+      "raw_duration_seconds": 2.08,
+      "asr": "Some apples are sweet.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 5,
       "visible": "Sweet apples taste best when eaten raw.",
-      "speech": "Sweet apples taste best when eaten raw."
+      "speech": "Sweet apples taste best when eaten raw.",
+      "file": "sentences/page-05.mp3",
+      "duration_seconds": 5.178,
+      "raw_duration_seconds": 2.56,
+      "asr": "Sweet apples taste best when eaten raw.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 6,
       "visible": "Other apples are tart.",
-      "speech": "Other apples are tart."
+      "speech": "Other apples are tart.",
+      "file": "sentences/page-06.mp3",
+      "duration_seconds": 3.669,
+      "raw_duration_seconds": 1.92,
+      "asr": "Other Apples Are Tart",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 7,
       "visible": "Tart apples taste best when cooked.",
-      "speech": "Tart apples taste best when cooked."
+      "speech": "Tart apples taste best when cooked.",
+      "file": "sentences/page-07.mp3",
+      "duration_seconds": 4.807,
+      "raw_duration_seconds": 2.56,
+      "asr": "Tart apples taste best when cooked.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 8,
       "visible": "Apples are not only delicious but also very good for our health.",
-      "speech": "Apples are not only delicious but also very good for our health."
+      "speech": "Apples are not only delicious but also very good for our health.",
+      "file": "sentences/page-08.mp3",
+      "duration_seconds": 7.059,
+      "raw_duration_seconds": 3.52,
+      "asr": "Apples are not only delicious, but also very good for our health.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 9,
       "visible": "They have a lot of vitamins, for example, vitamin C.",
-      "speech": "They have a lot of vitamins, for example, vitamin C."
+      "speech": "They have a lot of vitamins, for example, vitamin C.",
+      "file": "sentences/page-09.mp3",
+      "duration_seconds": 7.21,
+      "raw_duration_seconds": 3.84,
+      "asr": "They have a lot of vitamins, for example, vitamin C.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 10,
       "visible": "It helps our body stay strong.",
-      "speech": "It helps our body stay strong."
+      "speech": "It helps our body stay strong.",
+      "file": "sentences/page-10.mp3",
+      "duration_seconds": 4.331,
+      "raw_duration_seconds": 2.4,
+      "asr": "It helps our body stay strong.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 11,
       "visible": "Apples also have fibre, which is good for our stomach.",
-      "speech": "Apples also have fibre, which is good for our stomach."
+      "speech": "Apples also have fibre, which is good for our stomach.",
+      "file": "sentences/page-11.mp3",
+      "duration_seconds": 5.608,
+      "raw_duration_seconds": 3.36,
+      "asr": "Apples also have fiber, which is good for our stomach.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 12,
-      "visible": "As the saying goes, “An apple a day keeps the doctor away.”",
-      "speech": "As the saying goes, \"An apple a day keeps the doctor away.\""
+      "visible": "As the saying goes, \"An apple a day keeps the doctor away.\"",
+      "speech": "As the saying goes, \"An apple a day keeps the doctor away.\"",
+      "file": "sentences/page-12.mp3",
+      "duration_seconds": 6.455,
+      "raw_duration_seconds": 3.84,
+      "asr": "As the saying goes, an apple a day keeps the doctor away.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 13,
       "visible": "Eating apples can help us stay healthy and feel good.",
-      "speech": "Eating apples can help us stay healthy and feel good."
+      "speech": "Eating apples can help us stay healthy and feel good.",
+      "file": "sentences/page-13.mp3",
+      "duration_seconds": 5.55,
+      "raw_duration_seconds": 3.52,
+      "asr": "Eating apples can help us stay healthy and feel good.",
+      "asr_exact": true,
+      "needs_manual_review": false
     }
-  ]
+  ],
+  "model": "IndexTeam/IndexTTS-2.5",
+  "post_atempo": null,
+  "method": "fixed British reference cloned sentence by sentence with IndexTTS2.5; native 1.18 duration factor; strict local ASR; capped Rubber Band R3 alignment; two-pass loudness normalization",
+  "qa": {
+    "sentence_count": 14,
+    "asr_exact_count": 14,
+    "manual_review_pages": [],
+    "all_files_decode": true,
+    "checksums_verified": true
+  }
 }
